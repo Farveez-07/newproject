@@ -1,0 +1,10 @@
+class Student:
+    def __init__(self, name):
+        self.name = name
+
+    def display(self):
+        print("Hello, I am", self.name)
+
+
+student = Student("FARVEEZ")
+student.display()
